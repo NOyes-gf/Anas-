@@ -1,0 +1,6 @@
+{
+  "name": "NearChat",
+  "description": "Offline Bluetooth messenger for real-time chat, photo sharing, and video transfers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

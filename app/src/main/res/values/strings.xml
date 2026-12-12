@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NearChat</string>
+    <string name="nav_chats">Chats</string>
+    <string name="nav_nearby">Nearby</string>
+    <string name="nav_profile">Profile</string>
+    <string name="search_chats_hint">Search chats or Bluetooth devices</string>
+    <string name="empty_chats_title">No Bluetooth chats yet</string>
+    <string name="empty_chats_subtitle">Scan for nearby phones or pick a paired device on the Nearby tab to start messaging offline.</string>
+    <string name="scan_nearby_cta">Find Nearby Devices</string>
+    <string name="make_discoverable">Make Discoverable</string>
+    <string name="enable_bluetooth">Turn On Bluetooth</string>
+    <string name="grant_bluetooth_permissions">Allow Nearby Devices</string>
+    <string name="type_message_hint">Message via Bluetooth…</string>
+    <string name="bluetooth_listening">Listening for incoming chats</string>
+    <string name="bluetooth_connected">Connected via Bluetooth</string>
+    <string name="bluetooth_offline">Offline • Tap to connect</string>
+    <string name="media_gallery_title">Shared Media</string>
+</resources>
